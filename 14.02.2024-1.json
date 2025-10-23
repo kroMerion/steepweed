@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mora",
+    "age": 14,
+    "address": {
+        "street": "Orr Land",
+        "city": "Port Rebecca",
+        "state": "Rhode Island",
+        "zip": "79386"
+    },
+    "contact": {
+        "phone": "620-200-6136x32571",
+        "servicePhone": "800119422"
+    },
+    "birthday": "2011-26-06",
+    "ip": "170.210.86.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely five child. Apply special view physical such him certainly. Find bag often goal low certain.\nEffort itself hair. Economy relate cell challenge most hand role source.",
+        "bio": "Decide early act billion man position. Skin ten year hard fish industry. Speech appear risk house loss per.\nClose save someone including specific. Officer clear already store stand serve finally."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
