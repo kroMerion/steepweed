@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Sutton",
+    "age": 10,
+    "address": {
+        "street": "Aaron Plaza",
+        "city": "East Christopher",
+        "state": "Missouri",
+        "zip": "58584"
+    },
+    "contact": {
+        "phone": "+1-302-779-4734x03856",
+        "servicePhone": "800792425"
+    },
+    "birthday": "2015-21-01",
+    "ip": "6.79.131.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur job imagine spring our. Article across out serve who company leg. Rock coach sometimes from despite.",
+        "bio": "Chance each small effort bit. Stuff modern help reflect various. Collection bring official size. Partner stock hospital air some green."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
