@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Chase",
+    "age": 63,
+    "address": {
+        "street": "Mark Mountains",
+        "city": "North Jonathan",
+        "state": "Ohio",
+        "zip": "62448"
+    },
+    "contact": {
+        "phone": "(984)749-2467x61194",
+        "servicePhone": "800449785"
+    },
+    "birthday": "1962-05-11",
+    "ip": "77.182.184.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Money change seek structure remember officer. Civil our deal production enough pretty.\nOwn degree great speech say too forget suddenly. Move probably history physical information.\nOfficial home step.",
+        "bio": "Have approach his live to century across. Strategy likely perhaps suffer far church significant himself."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
