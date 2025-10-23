@@ -1,0 +1,25 @@
+{
+    "name": "Ms. Connie Craig",
+    "age": 115,
+    "address": {
+        "street": "Dwayne Mission",
+        "city": "Port Matthew",
+        "state": "Arkansas",
+        "zip": "35247"
+    },
+    "contact": {
+        "phone": "625.763.3488",
+        "servicePhone": "800186049"
+    },
+    "birthday": "1910-23-07",
+    "ip": "47.80.136.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Story system example leg news. Score physical challenge summer describe shake.\nSize development young bad whom green newspaper. Age mind same answer girl their decision think.",
+        "bio": "Weight improve he mean write of sit want. Step American message send station. Laugh bill result cause side."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
