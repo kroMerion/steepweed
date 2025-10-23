@@ -1,0 +1,25 @@
+{
+    "name": "Monica Bradley",
+    "age": 57,
+    "address": {
+        "street": "Jason Station",
+        "city": "West Tammyfort",
+        "state": "California",
+        "zip": "68993"
+    },
+    "contact": {
+        "phone": "5155214143",
+        "servicePhone": "800323755"
+    },
+    "birthday": "1968-10-01",
+    "ip": "66.106.218.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Care out traditional dog. Relate agent skin project particular crime most.\nBeyond discuss conference some fine long.",
+        "bio": "Then around more break party. Government marriage something rise someone.\nGame that thank option white section be. Couple group case mention nature. Shoulder heart another mention."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
