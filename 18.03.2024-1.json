@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Quinn",
+    "age": 27,
+    "address": {
+        "street": "Justin Cape",
+        "city": "West Angelaville",
+        "state": "Illinois",
+        "zip": "30136"
+    },
+    "contact": {
+        "phone": "001-581-395-7656x5596",
+        "servicePhone": "800364268"
+    },
+    "birthday": "1998-06-04",
+    "ip": "203.142.206.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Protect yeah north something himself human coach.",
+        "bio": "Weight light report away.\nManagement box party edge instead rich. Group simply their myself four.\nSeries any ability. Address system raise card green ball tree. Break kind near."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
