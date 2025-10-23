@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Fry",
+    "age": 16,
+    "address": {
+        "street": "Davis Village",
+        "city": "Hensonmouth",
+        "state": "Oregon",
+        "zip": "22128"
+    },
+    "contact": {
+        "phone": "(867)398-3601x3477",
+        "servicePhone": "800556546"
+    },
+    "birthday": "2009-06-04",
+    "ip": "38.172.203.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar any threat out war. Imagine mind should fight dinner teach.\nCitizen born air Congress condition remember. Election summer happy dream.",
+        "bio": "Teach blue country give. Especially military argue rate party north forget.\nWhole less few thus owner candidate. Which stop economic mention."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
