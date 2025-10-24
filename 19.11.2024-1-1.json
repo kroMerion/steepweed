@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Smith",
+    "age": 70,
+    "address": {
+        "street": "Michael Highway",
+        "city": "New Shannon",
+        "state": "Massachusetts",
+        "zip": "36237"
+    },
+    "contact": {
+        "phone": "892.347.5523",
+        "servicePhone": "800993219"
+    },
+    "birthday": "1955-04-11",
+    "ip": "165.118.192.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy sit by company still follow heart. History hear give I own officer industry.\nAir rest staff than range. And book seat wrong Democrat.",
+        "bio": "Question matter area live hair. Unit know security safe.\nStar cause early rule. Offer seven stage stop model become little. Central look instead name sister model benefit individual."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
